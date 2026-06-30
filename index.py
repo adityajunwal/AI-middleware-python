@@ -33,6 +33,8 @@ from src.services.commonServices.queueService.queueService import queue_obj
 from src.services.utils.auto_router_utils import run_supported_services_refresh_loop
 from src.services.utils.batch_script import repeat_function
 
+import utils.transport
+import utils.session
 async def consume_messages_in_executor():
     await queue_obj.consume_messages()
 
